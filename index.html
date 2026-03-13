@@ -3,35 +3,45 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Q4 Practice 1</title>
+    <title>Q4 Drill 1</title>
 </head>
 <body>
     
-    <h1>Javascript Conditional Statements</h1>
+    <h1>Your energy consumption</h1>
 
-    <input type="text" class="form-control" id="Age" placeholder="type here...">
+    <input type="text" class="form-control" id="CCC" placeholder="type here...">
 
-    <button class="btn btn-info" onclick="checkAge()">check</button>
+    <button class="btn btn-info" onclick="checkCCC()">check</button>
 
     <script>
-        function checkAge(){
-            var Age = document.getElementById("Age").value;
+        function checkCCC(){
+            var CCC = document.getElementById("CCC").value;
 
-        if (isNaN(Age) || Age < 0){
+        if (isNaN(CCC) || CCC < 0){
             alert("Please input a valid number.");
         }
 
-        if (Age < 18){
-            alert("You are underage.");
-
+        else if(CCC <= 100){
+            alert("Lifeline");
         }
 
-        else if(Age > 18){
-            alert("You are of legal age.");
+        else if(CCC <= 200){
+            alert("Low");
         }
+
+        else if(CCC <= 300){
+            alert("Average");
+        }
+
+        else if(CCC <= 500){
+            alert("High");
+        }
+
+
+
 
         else{
-            alert("Age could not be determined."); 
+            alert("Heavy"); 
         }
 
         }
